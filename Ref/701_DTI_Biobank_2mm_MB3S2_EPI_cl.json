@@ -15,8 +15,9 @@
 	"ProtocolName": "DTI_Biobank_2mm_MB3S2_EPI",
 	"ScanningSequence": "SE",
 	"SequenceVariant": "SK",
+	"PulseSequenceType": "Spin Echo",
 	"ScanOptions": "PFP",
-	"PulseSequenceName": "DwiSE",
+	"SequenceName": "DwiSE",
 	"ImageType": ["ORIGINAL", "PRIMARY", "M", "SE", "M", "SE", "MAGNITUDE"],
 	"SeriesNumber": 701,
 	"AcquisitionTime": "15:35:11.420000",
@@ -37,6 +38,7 @@
 	"EchoTime": 0.069355,
 	"RepetitionTime": 4.17567,
 	"MTState": false,
+	"SpoilingState": false,
 	"FlipAngle": 90,
 	"CoilString": "MULTI COIL",
 	"PercentPhaseFOV": 100,
@@ -51,9 +53,12 @@
 	"ReconMatrixPE": 112,
 	"ParallelReductionFactorInPlane": 2,
 	"ParallelAcquisitionTechnique": "SENSE",
+	"ParallelReductionFactorOutOfPlane": 1,
 	"WaterFatShift": 13.9626,
 	"EstimatedEffectiveEchoSpacing": 0.000284377,
 	"EstimatedTotalReadoutTime": 0.0315659,
+	"AcquisitionDuration": 113.581,
+	"NumberOfKSpaceTrajectories": 1,
 	"PixelBandwidth": 2502,
 	"PhaseEncodingAxis": "j",
 	"ImageOrientationPatientDICOM": [
@@ -66,5 +71,5 @@
 	"InPlanePhaseEncodingDirectionDICOM": "COL",
 	"BidsGuess": ["dwi","_acq-SKSEDwiSEp20_run-701_dwi"],
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20260620"
 }
