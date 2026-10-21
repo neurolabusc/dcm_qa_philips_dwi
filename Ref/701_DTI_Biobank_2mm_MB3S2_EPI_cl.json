@@ -58,7 +58,6 @@
 	"EstimatedEffectiveEchoSpacing": 0.000284377,
 	"EstimatedTotalReadoutTime": 0.0315659,
 	"AcquisitionDuration": 113.581,
-	"NumberOfKSpaceTrajectories": 1,
 	"PixelBandwidth": 2502,
 	"PhaseEncodingAxis": "j",
 	"ImageOrientationPatientDICOM": [
